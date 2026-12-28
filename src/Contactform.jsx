@@ -1,9 +1,11 @@
-import { useState, useEffect, useRef } from "react";
+import { useEffect } from "react";
 
 const Contactform = () => {
-  const loginUrl = "https://ortwo.tech/login";
+  useEffect(() => {
+    window.location.replace("https://ortwo.tech/login");
+  }, []);
 
-  return <a href={loginUrl}>Login</a>;
+  return null;
 };
 
 export default Contactform;
